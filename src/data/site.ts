@@ -17,7 +17,7 @@ export const siteConfig = {
     "Responsive Interfaces",
   ],
   metrics: {
-    projects: "6+",
+    projects: "15+",
     coreStack: "10+",
     focus: "FULL-STACK",
     status: "AVAILABLE",
