@@ -14,7 +14,7 @@ export type Project = {
   description: string;
   liveUrl?: string;
   githubUrl?: string;
-  caseStudy: {
+  caseStudy?: {
     overview: string;
     problem: string;
     solution: string;
@@ -87,6 +87,46 @@ export const projects: Project[] = [
       ],
     },
   },
+
+  {
+    slug: "recall",
+    name: "Recall",
+    type: "Full-Stack Learning Platform",
+    status: "LIVE",
+    stack: ["React", "Laravel", "PHP", "REST API", "MySQL"],
+    description:
+      "A spaced-repetition learning platform that personalizes review sessions based on performance, helping users build consistent study habits and retain knowledge.",
+    liveUrl: "https://recall-1qvg.vercel.app/",
+    githubUrl: "https://github.com/Kene-Okeke/recall",
+    caseStudy: {
+      overview:
+        "Recall is a full-stack learning platform that helps users track what they study and schedule future reviews based on their performance. It combines a React frontend with a Laravel backend to deliver a personalized study experience.",
+      problem:
+        "Learners often forget what they study when they do not revisit information consistently. Deciding what to review and when to review it can also make maintaining a study routine difficult.",
+      solution:
+        "Built a spaced-repetition application that records review performance and uses it to schedule future study sessions, helping users organize their learning and monitor progress.",
+      features: [
+        "Performance-based review scheduling",
+        "Personalized study queue",
+        "Topic-level progress tracking",
+        "Study streak tracking",
+        "Learning analytics",
+      ],
+      technology: ["React", "Laravel", "PHP", "REST API", "MySQL"],
+      architecture:
+        "Decoupled frontend and backend architecture, with React handling the user interface and communicating with a Laravel backend through a REST API. MySQL stores application data and review history.",
+      challenges: [
+        "Designing review scheduling around user performance",
+        "Connecting a React frontend to a separate Laravel backend",
+        "Tracking review history and topic progress",
+        "Building a consistent daily learning workflow",
+      ],
+      result:
+        "Deployed a working learning platform that turns topic reviews into a structured study routine, with progress tracking and personalized review scheduling.",
+      screenshots: [],
+    },
+  },
+
   {
     slug: "tap-munn",
     name: "Tap Mun'n",
@@ -195,48 +235,41 @@ export const projects: Project[] = [
       ],
     },
   },
+
   {
-    slug: "garden-of-becoming",
-    name: "The Garden of Becoming",
-    type: "Digital Publishing & Content Delivery Platform",
+    slug: "tryspring",
+    name: "TrySpring",
+    type: "Website Design & Development",
     status: "LIVE",
-    stack: ["WordPress", "WooCommerce", "JavaScript", "PHP", "Stripe"],
+    stack: ["WordPress", "Elementor", "Custom CSS", "JavaScript"],
     description:
-      "Production digital publishing platform for e-books and audiobooks, featuring custom JavaScript audio experiences, Stripe payments, protected content delivery, customer accounts, and automated fulfillment.",
-    liveUrl: "https://thegardenofbecoming.com/",
+      "A marketing website built with WordPress and Elementor, featuring custom scroll animations, luxury gold gradient text effects, strategic copywriting, an FAQ section, and responsive layouts.",
+    liveUrl: "https://www.tryspring.io/",
     caseStudy: {
       overview:
-        "A production digital publishing and content delivery platform for e-books and audiobooks. Extended WordPress and WooCommerce with Stripe payments, custom JavaScript audio previews, protected digital asset delivery, customer accounts, and automated fulfillment workflows.",
+        "TrySpring is a marketing website built with WordPress and Elementor, enhanced with custom CSS and JavaScript to create a polished, responsive user experience.",
       problem:
-        "The client needed a direct-to-customer publishing platform capable of securely selling and delivering digital books and audiobooks while automating payment processing, content delivery, customer access, and post-purchase communication.",
+        "The website needed a visually distinctive presentation, clear messaging, and a responsive layout that communicated its value proposition effectively across devices.",
       solution:
-        "Built a WooCommerce-powered publishing platform with Stripe payment processing, custom JavaScript audiobook previews, automated confirmation and delivery emails, protected expiring download links, and customer account functionality for managing purchased content.",
+        "Customized the website with CSS scroll animations, luxury gold gradient text effects, strategic copywriting, a dedicated FAQ section, and mobile-responsive styling.",
       features: [
-        "Integrated Stripe payment processing",
-        "Custom JavaScript audiobook preview player",
-        "Automated purchase confirmation and delivery emails",
-        "Protected expiring download links",
-        "Customer account and digital library functionality",
-        "End-to-end automated fulfillment",
+        "Custom CSS scroll animations",
+        "Luxury gold gradient text effects",
+        "Copywriting and content strategy",
+        "Custom FAQ section development",
+        "Mobile-responsive design",
       ],
-      technology: [
-        "WordPress",
-        "WooCommerce",
-        "Stripe",
-        "JavaScript",
-        "PHP",
-        "CSS",
-      ],
+      technology: ["WordPress", "Elementor", "Custom CSS", "JavaScript"],
       architecture:
-        "WordPress and WooCommerce provide the application and commerce foundation, with Stripe handling payment processing, custom JavaScript powering the audiobook preview experience, and WooCommerce digital delivery and email workflows coordinating protected post-purchase content access.",
+        "WordPress provides the content management foundation, Elementor supports page construction, and custom CSS and JavaScript enhance visual effects, animations, and responsive interactions.",
       challenges: [
-        "Building a controlled audiobook preview experience without exposing full audio assets",
-        "Implementing protected, expiring access to purchased digital files",
-        "Connecting payment completion to a reliable automated delivery workflow",
-        "Creating a customer access flow for managing previously purchased content",
+        "Creating smooth scroll animations with custom CSS",
+        "Implementing polished gold gradient text effects",
+        "Maintaining responsive layouts across screen sizes",
+        "Presenting website content with clear messaging and hierarchy",
       ],
       result:
-        "Delivered a production digital publishing platform that processed $10K+ in revenue within the first 90 days, with zero manual fulfillment and fully automated digital delivery.",
+        "Delivered a responsive marketing website with custom visual effects, structured content, and a polished presentation.",
       screenshots: [],
     },
   },

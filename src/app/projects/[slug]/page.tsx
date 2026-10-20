@@ -12,6 +12,7 @@ import { StatusBadge } from "@/components/dashboard/StatusBadge";
 import { Button } from "@/components/ui/Button";
 import { Card, CardHeader } from "@/components/ui/Card";
 import { ScreenshotPlaceholder } from "@/components/dashboard/ScreenshotPlaceholder";
+import { redirect } from "next/navigation";
 
 type Props = {
   params: Promise<{ slug: string }>;
@@ -58,7 +59,12 @@ function CaseStudySection({
 }
 
 function ProjectCaseStudy({ project }: { project: Project }) {
+
   const { caseStudy: cs } = project;
+
+  if (!cs) {
+    redirect("/#projects");
+  }
 
   return (
     <div className="min-h-screen bg-background">
