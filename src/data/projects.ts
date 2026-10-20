@@ -128,58 +128,6 @@ export const projects: Project[] = [
   },
 
   {
-    slug: "tap-munn",
-    name: "Tap Mun'n",
-    type: "Web Application / Game",
-    status: "BUILDING",
-    stack: ["Next.js", "React", "Prisma", "PostgreSQL", "Tailwind CSS"],
-    description:
-      "Interactive web application with game mechanics, user profiles, and real-time scoring built with Next.js and PostgreSQL.",
-    githubUrl: "https://github.com/Kene-Okeke/Tap-Munn",
-    caseStudy: {
-      overview:
-        "Tap Mun'n is an interactive web-based game application that combines engaging gameplay with user account management and leaderboard functionality. Currently in active development using the Next.js App Router.",
-      problem:
-        "Creating a lightweight, browser-based game experience that tracks user progress, maintains scores, and scales without native app distribution.",
-      solution:
-        "Building a Next.js application with React for interactive UI, Prisma ORM connected to PostgreSQL for persistent user data and scores, and Tailwind CSS for a polished interface.",
-      features: [
-        "Interactive tap-based gameplay",
-        "User registration and profile management",
-        "Score tracking and leaderboard",
-        "Responsive design for mobile and desktop",
-        "Session persistence and game state management",
-      ],
-      technology: [
-        "Next.js 14+",
-        "React",
-        "TypeScript",
-        "Prisma",
-        "PostgreSQL",
-        "Tailwind CSS",
-      ],
-      architecture:
-        "Full-stack Next.js with App Router, API routes for game logic and user operations, Prisma as the data layer, and PostgreSQL for relational storage of users, sessions, and scores.",
-      challenges: [
-        "Optimizing game loop performance within React's rendering model",
-        "Designing a schema that supports both anonymous and registered play sessions",
-        "Balancing game difficulty progression with user retention",
-      ],
-      result:
-        "Core gameplay and user system architecture are in place. Ongoing development focuses on leaderboard features and mobile UX refinements.",
-      screenshots: [
-        {
-          src: "/projects/tap-munn/gameplay.png",
-          alt: "Tap Mun'n gameplay screen",
-        },
-        {
-          src: "/projects/tap-munn/auth.png",
-          alt: "Tap Mun'n authentication view",
-        },
-      ],
-    },
-  },
-  {
     slug: "adrf-group",
     name: "ADRF Group",
     type: "Corporate Web Experience & UX Revamp",
@@ -271,6 +219,59 @@ export const projects: Project[] = [
       result:
         "Delivered a responsive marketing website with custom visual effects, structured content, and a polished presentation.",
       screenshots: [],
+    },
+  },
+
+  {
+    slug: "tap-munn",
+    name: "Tap Mun'n",
+    type: "Web Application / Game",
+    status: "BUILDING",
+    stack: ["Next.js", "React", "Prisma", "PostgreSQL", "Tailwind CSS"],
+    description:
+      "Interactive web application with game mechanics, user profiles, and real-time scoring built with Next.js and PostgreSQL.",
+    githubUrl: "https://github.com/Kene-Okeke/Tap-Munn",
+    caseStudy: {
+      overview:
+        "Tap Mun'n is an interactive web-based game application that combines engaging gameplay with user account management and leaderboard functionality. Currently in active development using the Next.js App Router.",
+      problem:
+        "Creating a lightweight, browser-based game experience that tracks user progress, maintains scores, and scales without native app distribution.",
+      solution:
+        "Building a Next.js application with React for interactive UI, Prisma ORM connected to PostgreSQL for persistent user data and scores, and Tailwind CSS for a polished interface.",
+      features: [
+        "Interactive tap-based gameplay",
+        "User registration and profile management",
+        "Score tracking and leaderboard",
+        "Responsive design for mobile and desktop",
+        "Session persistence and game state management",
+      ],
+      technology: [
+        "Next.js 14+",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "Tailwind CSS",
+      ],
+      architecture:
+        "Full-stack Next.js with App Router, API routes for game logic and user operations, Prisma as the data layer, and PostgreSQL for relational storage of users, sessions, and scores.",
+      challenges: [
+        "Optimizing game loop performance within React's rendering model",
+        "Designing a schema that supports both anonymous and registered play sessions",
+        "Balancing game difficulty progression with user retention",
+      ],
+      result:
+        "Core gameplay and user system architecture are in place. Ongoing development focuses on leaderboard features and mobile UX refinements.",
+      screenshots: [
+        {
+          src: "/projects/tap-munn/gameplay.png",
+          alt: "Tap Mun'n gameplay screen",
+        },
+        {
+          src: "/projects/tap-munn/auth.png",
+          alt: "Tap Mun'n authentication view",
+        },
+      ],
     },
   },
 ];
