@@ -5,7 +5,7 @@ export const siteConfig = {
   location: "Remote · WAT (UTC+1)",
   description:
     "Kenechukwu (Kene) Okeke is a full-stack engineer and the founder of Vibe Deploy. He builds and ships production software end to end with TypeScript, React, Next.js, Node.js, Python, Laravel and AWS.",
-  url: "https://portfolio-website-flame-eta-69.vercel.app",
+  url: "https://kenesportfolio.vercel.app",
   available: true,
   availability: "Open to full-time engineering roles",
   email: "keneokeke4@gmail.com",
