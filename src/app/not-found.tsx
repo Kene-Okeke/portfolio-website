@@ -1,25 +1,20 @@
-import Link from "next/link";
+import { Pill } from "@/components/site/Buttons";
 
 export default function NotFound() {
   return (
-    <div className="min-h-screen bg-background flex items-center justify-center px-4">
-      <div className="text-center">
-        <p className="text-[10px] font-mono tracking-[0.2em] text-muted uppercase">
-          404
+    <section className="flex min-h-[70vh] items-center justify-center bg-canvas px-5 py-24 text-center">
+      <div>
+        <p className="type-eyebrow text-ink-secondary">404</p>
+        <h1 className="type-display mt-2 text-ink">This page didn&apos;t ship.</h1>
+        <p className="type-lead mx-auto mt-4 max-w-[26em] text-ink-secondary">
+          The page you&apos;re looking for doesn&apos;t exist. The work does, though.
         </p>
-        <h1 className="mt-2 text-xl font-semibold text-foreground">
-          Page not found
-        </h1>
-        <p className="mt-2 text-sm text-muted">
-          The page you&apos;re looking for doesn&apos;t exist.
-        </p>
-        <Link
-          href="/"
-          className="inline-block mt-6 text-sm text-accent hover:text-accent/80 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded"
-        >
-          ← Back to portfolio
-        </Link>
+        <div className="mt-8">
+          <Pill href="/#work" size="lg">
+            See the work
+          </Pill>
+        </div>
       </div>
-    </div>
+    </section>
   );
 }
