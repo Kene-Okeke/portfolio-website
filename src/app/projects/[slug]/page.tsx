@@ -18,7 +18,7 @@ type Props = {
   params: Promise<{ slug: string }>;
 };
 
-const DEDICATED_CASE_STUDY_SLUGS = ["shop-eleven", "garden-of-becoming"];
+const DEDICATED_CASE_STUDY_SLUGS = ["shop-eleven", "garden-of-becoming", "vibe-deploy", "vibe-agent", "recall", "tap-munn"];
 
 export async function generateStaticParams() {
   return getAllProjectSlugs()

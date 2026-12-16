@@ -78,15 +78,15 @@ export const projects: Project[] = [
         "Launched publicly on 4 December 2026. People can now go from an AI-built project on their laptop to a live URL with a single upload, and the platform runs as a real business with Free and Pro plans.",
       screenshots: [
         {
-          src: "/projects/vibe-deploy/home-dark.jpg",
+          src: "/projects/vibe-deploy/dark.jpg",
           alt: "Vibe Deploy home page in dark mode",
         },
         {
-          src: "/projects/vibe-deploy/home-light.jpg",
+          src: "/projects/vibe-deploy/light.jpg",
           alt: "Vibe Deploy home page in light mode with the ZIP upload card",
         },
         {
-          src: "/projects/vibe-deploy/fact-sheet.jpg",
+          src: "/projects/vibe-deploy/about.jpg",
           alt: "The About Vibe Deploy fact sheet page",
         },
       ],
@@ -240,7 +240,7 @@ export const projects: Project[] = [
         "Deployed a working learning platform that turns topic reviews into a structured study routine, with progress tracking and personalized review scheduling.",
       screenshots: [
         {
-          src: "/projects/recall/home.jpg",
+          src: "/projects/recall/mobile-entry.jpg",
           alt: "Recall landing screen",
         },
       ],
