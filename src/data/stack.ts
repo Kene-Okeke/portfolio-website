@@ -5,19 +5,23 @@ export type StackGroup = {
 
 export const stackGroups: StackGroup[] = [
   {
-    category: "Languages & frontend",
-    items: ["TypeScript", "JavaScript", "Python", "PHP", "SQL", "React", "Next.js", "Vite"],
+    category: "LANGUAGES",
+    items: ["PHP", "JavaScript", "HTML", "CSS"],
   },
   {
-    category: "Backend",
-    items: ["Node.js", "FastAPI", "Laravel", "REST APIs", "Socket.IO", "JWT", "Pydantic", "Sanctum"],
+    category: "FRAMEWORKS",
+    items: ["Laravel", "React", "Next.js"],
   },
   {
-    category: "Data & cloud",
-    items: ["PostgreSQL", "MySQL", "MongoDB", "Prisma", "AWS EC2", "Oracle Cloud", "Docker", "Caddy", "Nginx", "CI/CD", "Linux"],
+    category: "DATABASES",
+    items: ["MySQL", "PostgreSQL", "Prisma"],
   },
   {
-    category: "AI & quality",
-    items: ["Gemini API", "Agent workflows", "Claude Code", "Cursor", "GitHub Copilot", "pytest", "Prometheus", "Grafana"],
+    category: "TOOLS",
+    items: ["Git", "Docker", "VS Code"],
+  },
+  {
+    category: "CMS",
+    items: ["WordPress", "WooCommerce"],
   },
 ];
